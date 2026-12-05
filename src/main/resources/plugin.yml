@@ -1,0 +1,21 @@
+name: BermudasHeart
+version: '${version}'
+main: dev.bermudasheart.BermudasHeartPlugin
+api-version: '1.21.4'
+description: An ocean-forged god mace with a tidal shockwave.
+authors: [You]
+
+commands:
+  bermudasheart:
+    description: Give yourself or another player Bermuda's Heart, or reload the config.
+    usage: /bermudasheart <give|reload> [player]
+    aliases: [bheart]
+    permission: bermudasheart.admin
+
+permissions:
+  bermudasheart.admin:
+    description: Use /bermudasheart give and reload.
+    default: op
+  bermudasheart.use:
+    description: Use Bermuda's Heart abilities.
+    default: true

@@ -1,0 +1,50 @@
+# Bermuda's Heart configuration
+
+shockwave:
+  # Seconds between shockwaves
+  cooldown: 8
+  # How far the wave travels (blocks)
+  radius: 7.0
+  # Damage dealt to each mob caught in the wave (2 = one heart)
+  damage: 8.0
+  # Horizontal push strength
+  knockback: 1.4
+  # Upward launch strength
+  lift: 0.75
+  # Seconds of Slowness applied to anything hit ("dragged by the current")
+  slowness-seconds: 3
+  # Can the shockwave hit other players?
+  hit-players: true
+
+dash:
+  # Tidal Dash (sneak + right-click): launches you the way you're looking
+  cooldown: 10
+  # Forward launch strength
+  power: 2.2
+  # Extra upward boost
+  lift: 0.35
+
+passives:
+  # Stormcaller: damage multiplier for mace hits and shockwaves while it's raining in your world
+  rain-damage-multiplier: 1.15
+
+recipe:
+  # Prismarine shards, Heart of the Sea, Nautilus shells, Heavy Core, Breeze Rod
+  enabled: true
+
+ultimate:
+  # The True Triangle: land this many mace hits in a row on the same target
+  enabled: true
+  hits-needed: 5
+  # Max seconds between hits before the combo resets
+  combo-window-seconds: 3
+  # How long the domain lasts (90 = 1:30)
+  duration-seconds: 90
+  # Damage per second for touching the water (4 = 2 hearts)
+  water-damage-per-second: 4.0
+  # Your damage multiplier while inside your own domain
+  caster-damage-multiplier: 1.25
+  # Whether the water hurts you (the caster) too
+  caster-immune-to-water: true
+  # Seconds before you can open another domain (counted from when it opens)
+  cooldown-seconds: 180
